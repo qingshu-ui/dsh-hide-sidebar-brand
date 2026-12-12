@@ -32,7 +32,12 @@ Clearing `sidebar.brand.mark` also clears the collapsed rail's resting icon, bec
 
 ## Compatibility
 
-Verified on DSH `0.2.2-rc.5` (Windows Desktop). The plugin only uses the public slot API and fails open: if the slots are missing, renamed, or already taken at the same priority, it registers nothing and the original brand stays visible with a console warning.
+Requires DSH `^0.2.2-rc.5`, which spans the whole `0.2.x` line.
+
+- **`0.2.2-rc.5`** — the release the plugin was written and visually verified on (Windows Desktop).
+- **`0.3.0-rc.1`** — re-verified after the upgrade. Both brand slots still exist with the same kind and scope, `ctx.slots.register` and `inject` keep their signatures, a single slot still renders its lowest priority, and the official artwork still registers at the implicit `0`. The sidebar still renders the brand row through the `logoRow` class and still marks the Windows caption layout with `data-windows-titlebar`. No upgrade guide across `0.2.3`–`0.3.0` names `sidebar.brand` or the brand row.
+
+The plugin only uses the public slot API and fails open: if the slots are missing, renamed, or already taken at the same priority, it registers nothing and the original brand stays visible with a console warning.
 
 ## Files
 
