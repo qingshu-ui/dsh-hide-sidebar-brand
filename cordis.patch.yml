@@ -1,0 +1,3 @@
+- insert:
+    - id: hide-sidebar-brand
+      name: 'dsh-hide-sidebar-brand'

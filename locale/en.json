@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Hide sidebar brand",
+    "description": "Hides the DeepSeek Harness brand row in the upper-left corner of the sidebar: the whale mark, the wordmark and the build-version badge. On the Windows caption layout the emptied row collapses, so the sidebar starts at New Session; on other layouts the row keeps its height because the sidebar collapse toggle sits in it. The blank-session whale decoration stays. Turn the bundle off in Plugins to get the original brand back."
+  }
+}

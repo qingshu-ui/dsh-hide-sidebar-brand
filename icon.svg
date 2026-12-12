@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-labelledby="t">
+  <title id="t">Hide sidebar brand</title>
+  <!-- Sidebar panel with its upper-left brand row drawn as faint ghosts:
+       the space stays, the mark and wordmark do not draw. -->
+  <rect x="6" y="4" width="24" height="28" rx="5" fill="none" stroke="#5b6470" stroke-width="2"/>
+  <rect x="10" y="9" width="6" height="6" rx="1.5" fill="none" stroke="#c3c9d1" stroke-width="1.5"/>
+  <path d="M19.5 10.5h7M19.5 13.5h4.5" fill="none" stroke="#c3c9d1" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M10.5 20.5h15M10.5 25h11" fill="none" stroke="#5b6470" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+</svg>
