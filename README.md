@@ -4,13 +4,25 @@ A DeepSeek Harness (DSH) plugin that hides the brand row in the upper-left corne
 
 ## Install
 
-From this repository, inside DSH:
+This package is installed from Git, so the version is selected with a `#`
+fragment. Every release is tagged `v<version>`:
 
 ```
-dsh plugin --profile <profile> add github:qingshu-ui/dsh-hide-sidebar-brand
+dsh plugin --profile <profile> add github:qingshu-ui/dsh-hide-sidebar-brand#v1.2.0
 ```
 
-Or install the bundle from DSH itself — **Settings → Plugins → Add plugin** — with the spec `github:qingshu-ui/dsh-hide-sidebar-brand`, then enable the `dsh-hide-sidebar-brand` bundle in **Plugins → Installed**.
+Or install the bundle from DSH itself — **Settings → Plugins → Add plugin** — with
+the spec `github:qingshu-ui/dsh-hide-sidebar-brand#v1.2.0`, then enable the
+`dsh-hide-sidebar-brand` bundle in **Plugins → Installed**.
+
+Omit the fragment to follow the default branch instead of a release.
+
+> **A tag is a convention, not a check.** pnpm resolves the tag but never compares
+> it against the `version` in `package.json`, so tag names must be kept equal to
+> that field by hand. For a pin that cannot move, use a full 40-character commit
+> instead of a tag.
+
+Releases: [tags](https://github.com/qingshu-ui/dsh-hide-sidebar-brand/tags).
 
 ## Turn it off
 
