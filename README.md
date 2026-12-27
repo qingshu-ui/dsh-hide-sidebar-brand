@@ -8,11 +8,11 @@ This package is installed from Git, so the version is selected with a `#`
 fragment. Every release is tagged `v<version>`:
 
 ```
-dsh plugin --profile <profile> add github:qingshu-ui/dsh-hide-sidebar-brand#v1.2.0
+dsh plugin --profile <profile> add github:qingshu-ui/dsh-hide-sidebar-brand#v1.3.0
 ```
 
 Or install the bundle from DSH itself — **Settings → Plugins → Add plugin** — with
-the spec `github:qingshu-ui/dsh-hide-sidebar-brand#v1.2.0`, then enable the
+the spec `github:qingshu-ui/dsh-hide-sidebar-brand#v1.3.0`, then enable the
 `dsh-hide-sidebar-brand` bundle in **Plugins → Installed**.
 
 Omit the fragment to follow the default branch instead of a release.
@@ -44,10 +44,11 @@ Clearing `sidebar.brand.mark` also clears the collapsed rail's resting icon, bec
 
 ## Compatibility
 
-Requires DSH `^0.2.2-rc.5 || ^0.3.0-rc.1` — that is, `0.2.2-rc.5` up to, but not including, `0.4.0`. `^0.2.2` alone would stop at `0.3.0`, so both minors are named explicitly.
+Requires DSH `^0.2.2-rc.5 || ^0.3.0-rc.1 || ^0.4.0-rc.1` — that is, `0.2.2-rc.5` up to, but not including, `0.5.0`. `^0.2.2` alone would stop at `0.3.0` and `^0.3.0` alone at `0.4.0`, so each minor is named explicitly.
 
 - **`0.2.2-rc.5`** — the release the plugin was written and visually verified on (Windows Desktop).
 - **`0.3.0-rc.1`** — re-verified after the upgrade. Both brand slots still exist with the same kind and scope, `ctx.slots.register` and `inject` keep their signatures, a single slot still renders its lowest priority, and the official artwork still registers at the implicit `0`. The sidebar still renders the brand row through the `logoRow` class and still marks the Windows caption layout with `data-windows-titlebar`. No upgrade guide across `0.2.3`–`0.3.0` names `sidebar.brand` or the brand row.
+- **`0.4.0-rc.1`** — re-verified after the upgrade. Both brand slots still exist with the same kind and scope, the official artwork still registers at the implicit priority `0`, a single slot still renders its lowest priority, and the sidebar still renders the brand row through the `logoRow` class and the `data-windows-titlebar` attribute. No upgrade guide across `0.3.0-rc.1`–`0.4.0-alpha.3` names `sidebar.brand` or the brand row.
 
 The plugin only uses the public slot API and fails open: if the slots are missing, renamed, or already taken at the same priority, it registers nothing and the original brand stays visible with a console warning.
 
@@ -61,6 +62,7 @@ The plugin only uses the public slot API and fails open: if the slots are missin
 | `client.js` | Browser half: the two empty brand occupants and their scoped rules |
 | `locale/en.json`, `locale/zh.json` | Plugin Manager title and description |
 | `icon.svg` | Plugin row icon |
+| `CHANGELOG.md` | Release notes, one entry per tag |
 
 ## License
 
